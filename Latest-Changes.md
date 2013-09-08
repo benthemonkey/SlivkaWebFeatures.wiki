@@ -3,6 +3,8 @@
 * Moved from Google Charts to HighCharts
 * Better date range selection on breakdown page and stylized "Show Unattended" checkbox
 * The Points Table now loads 8 times faster when it's full of events
+* Event info now shows on click instead of on hover on the table
+* Photos of Slivkans next to their names on the points submission form! Try hovering over the photos.
 * Whenever a request to the server is made, a loading bar appears at the top of the page. This bar has no relation to the actual load time, but it makes it feel like something is happening
 
 ###Technical Mumbo Jumbo
