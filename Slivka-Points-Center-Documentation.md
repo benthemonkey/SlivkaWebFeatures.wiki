@@ -88,10 +88,10 @@ https://help.github.com/articles/set-up-git
 ##### MAMP
 Now that you have the files, you need to create your own version of the server. For macs, there is this program called MAMP that stands for Mac, Apache, Mysql, PHP. These are the exact tools I use for SPC, so it is super convenient. 
 
+http://mamp.info/en/index.html (The free version)
+
 ##### Any Text Editor
 You don't need any fancy IDE (integrated development environment), all you need is a text editor. I recommend [Sublime Text 2](http://www.sublimetext.com/2).
-
-http://mamp.info/en/index.html (The free version)
 
 #### Guide to the Three Layers of SPC's Web Infrastructure
 
