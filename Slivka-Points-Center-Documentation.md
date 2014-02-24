@@ -3,17 +3,17 @@
 Congratulations on becoming Vice President of Slivka. I have taken the liberty of automating your job. Your mission, should you choose to accept it, is to acquire the skills necessary to maintain the system I put in place. If you're feeling adventurous, you can even improve upon it.
 
 ### Sections:
-1. The Basics
+1. [The Basics](#wiki-the-basics)
     1. Accessing the Internals of SPC
     2. Accessing the Web Interface
-2. Common Task Walkthroughs
+2. [Common Task Walkthroughs](#wiki-common-task-walkthroughs)
     1. Term Transition
     2. Pre-Spring Quarter Setup
     3. Housing Selection
     4. Fixing an Event Submission
     5. Deleting an Event Submission
     6. Committee Points
-3. Advanced Usage
+3. [Advanced Usage](#wiki-advanced-usage)
     1. Setting up a local environment
         1. Git
         2. MAMP
@@ -78,17 +78,21 @@ Add quarter to quarters table
 ### Advanced Usage
 
 #### Setting up a Local Environment
-You never want to modify the files of website in production directly if you can avoid it. So whenever I wanted to make a change to SPC, I'd do it on a local copy of the site first.
+You never want to modify the files of a website in production directly if you can avoid it. So whenever I wanted to make a change to SPC, I'd do it on a local copy of the site first, test it, then send it over to the live site.
 
 ##### Git
-I use github to keep a version history of every change I make to SPC files. Github uses the version control program called git. You can either install git onto your computer or use github's client software.
+I use Github to keep a version history of every change I make to SPC files. Github uses the version control program called git. You can either install git onto your computer or use github's client software.
+
+https://help.github.com/articles/set-up-git
 
 ##### MAMP
 Now that you have the files, you need to create your own version of the server. For macs, there is this program called MAMP that stands for Mac, Apache, Mysql, PHP. These are the exact tools I use for SPC, so it is super convenient. 
 
+http://mamp.info/en/index.html (The free version)
 
 #### Guide to the Three Layers of SPC's Web Infrastructure
 
 ##### Data Query Layer (Javascript, HTML, CSS)
 ##### Data Manipulation Layer (PHP)
 ##### Data Description Layer (SQL)
+Look! A pretty visualization of the SPC database Schema! [Click me!](http://slivka.northwestern.edu/phpadmin/?username=root&db=slivka&schema=committeeattendance%3A1.2316x-0.077_bonuspoints%3A1.3856x21.2455_courses%3A8.3904x44.1076_directory%3A13.55x50.5044_fellowattendance%3A31.5604x39.8738_events%3A25.8641x50.9585_fellows%3A38.4883x51.0354_helperpoints%3A1.3086x12.8551_points%3A1.2316x-7.6977_nicknames%3A-1.1546x57.0396_pointscorrection%3A17.7816x29.636_pointsform%3A12.2393x0.3849_rankings%3A1.5398x32.8741_quarters%3A15.5493x51.1894_totals%3A1.4626x30.0209_slivkans%3A-1.1546x51.1894_suites%3A1.4626x44.5694_committees%3A1.3856x36.3329)
