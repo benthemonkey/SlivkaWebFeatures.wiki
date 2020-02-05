@@ -61,10 +61,10 @@ Be careful when you use this tool, as you can do a lot of damage if you're tryin
 #### Housing Selection
 
 #### Pre-Fall-Quarter To-Do List
-Update the Directory
-Add "qtr_final" values to anyone not living in Slivka in the fall
-Add incoming freshmen to the database
-Update "suite" of everyone living in Slivka in the fall
+1. Update the Directory
+1. Add "qtr_final" values to anyone not living in Slivka in the fall
+1. Add incoming freshmen to the database
+1. Update "suite" of everyone living in Slivka in the fall
 
 Adding incoming freshmen
 Usually some time over the summer, freshmen will start joining the facebook group. When more than half have joined, I started going through the list and searching their names on the NU Directory. As soon as you can verify their NU Email you can add them to the directory.
